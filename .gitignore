@@ -1,0 +1,5 @@
+build/
+.venv/
+data/*.tif
+data/*.npy
+data/costmap.txt
